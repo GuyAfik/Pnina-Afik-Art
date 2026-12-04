@@ -8,6 +8,11 @@ const GeoTechnicalCloth = () => {
     "/gallery/geoTechnicalCloth/image5.jpg",
     "/gallery/geoTechnicalCloth/image7.jpg",
     "/gallery/geoTechnicalCloth/image8.jpg",
+    "/gallery/geoTechnicalCloth/image11.jpg",
+    "/gallery/geoTechnicalCloth/image12.jpg",
+    "/gallery/geoTechnicalCloth/image13.jpg",
+    "/gallery/geoTechnicalCloth/image14.jpg",
+    "/gallery/geoTechnicalCloth/image15.jpg",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);

@@ -12,6 +12,9 @@ const Paintings = () => {
     "/gallery/paintings/image12.jpg",
     "/gallery/paintings/image13.jpg",
     "/gallery/paintings/image14.jpg",
+    "/gallery/paintings/image15.jpg",
+    "/gallery/paintings/image16.jpg",
+    "/gallery/paintings/image17.jpg",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);

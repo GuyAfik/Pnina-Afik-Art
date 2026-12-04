@@ -7,6 +7,7 @@ const OutdoorExhibitions = () => {
     "/gallery/outdoorExhibitions/image2.jpg",
     "/gallery/outdoorExhibitions/image3.jpg",
     "/gallery/outdoorExhibitions/image4.jpg",
+    "/gallery/outdoorExhibitions/image5.jpg",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
