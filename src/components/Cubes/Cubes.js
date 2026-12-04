@@ -6,6 +6,7 @@ const Cubes = () => {
     "/gallery/cubes/image1.jpg",
     "/gallery/cubes/image2.jpg",
     "/gallery/cubes/image3.jpg",
+    "/gallery/cubes/image4.jpg",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
