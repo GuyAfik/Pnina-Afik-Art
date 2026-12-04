@@ -7,7 +7,6 @@ const OversizedInstallations = () => {
     "/gallery/oversizedInstallations/image2.jpg",
     "/gallery/oversizedInstallations/image3.jpg",
     "/gallery/oversizedInstallations/image4.jpg",
-    "/gallery/oversizedInstallations/image5.jpg",
     "/gallery/oversizedInstallations/image6.jpg",
     "/gallery/oversizedInstallations/image7.jpg",
     "/gallery/oversizedInstallations/image8.jpg",

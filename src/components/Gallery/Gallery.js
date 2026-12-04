@@ -13,7 +13,7 @@ const Gallery = () => {
     {
       id: 2,
       headline: "Cloth Compositions",
-      imageSrc: "/gallery/clothCompositions/image1.jpg",
+      imageSrc: "/gallery/clothCompositions/image4.jpg",
       to: "/gallery/cloth-compositions",
     },
     {

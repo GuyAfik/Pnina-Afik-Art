@@ -3,13 +3,9 @@ import "./ClothCompositions.css";
 
 const ClothCompositions = () => {
   const images = [
-    "/gallery/clothCompositions/image1.jpg",
-    "/gallery/clothCompositions/image2.jpg",
-    "/gallery/clothCompositions/image3.jpg",
     "/gallery/clothCompositions/image4.jpg",
     "/gallery/clothCompositions/image5.jpg",
     "/gallery/clothCompositions/image6.jpg",
-    "/gallery/clothCompositions/image7.jpg",
     "/gallery/clothCompositions/image8.jpg",
     "/gallery/clothCompositions/image9.jpg",
     "/gallery/clothCompositions/image10.jpg",
