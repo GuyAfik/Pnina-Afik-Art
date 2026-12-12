@@ -10,8 +10,6 @@
   --color-accent-light: #c4a882;
   --color-border: #e0ddd8;
   --color-white: #ffffff;
-  --font-serif: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Montserrat", sans-serif;
   --navbar-height: 70px;
   --transition: all 0.35s ease;
 }
@@ -74,7 +72,7 @@ button:focus {
   border-bottom: 1px solid var(--color-border);
   transition: var(--transition) !important;
   padding: 0 2rem !important;
-  font-family: var(--font-sans);
+  font-family: var(--font-main);
 }
 
 .sticky {
@@ -84,7 +82,7 @@ button:focus {
 }
 
 .navbar-brand-name {
-  font-family: var(--font-serif);
+  font-family: var(--font-main);
   font-size: 1.5rem;
   font-weight: 400;
   letter-spacing: 0.12em;
@@ -99,7 +97,7 @@ button:focus {
 
 .navbar .navbar-nav .nav-link {
   color: var(--color-text) !important;
-  font-family: var(--font-sans);
+  font-family: var(--font-main);
   font-size: 0.72rem !important;
   font-weight: 500;
   letter-spacing: 0.18em;
@@ -221,7 +219,7 @@ button:focus {
 }
 
 .home-about-social h1 {
-  font-family: var(--font-serif);
+  font-family: var(--font-main);
   font-size: 2rem !important;
   font-weight: 400;
   letter-spacing: 0.1em;
@@ -301,7 +299,7 @@ button:focus {
 }
 
 .footer-artist-name {
-  font-family: var(--font-serif);
+  font-family: var(--font-main);
   font-size: 1.1rem;
   font-weight: 400;
   letter-spacing: 0.15em;
@@ -343,7 +341,7 @@ button:focus {
 }
 
 .footer-copy p {
-  font-family: var(--font-sans);
+  font-family: var(--font-main);
   font-size: 0.65rem;
   font-weight: 400;
   letter-spacing: 0.1em;
@@ -398,7 +396,7 @@ button:focus {
 }
 
 .about-header h1 {
-  font-family: var(--font-sans);
+  font-family: var(--font-main);
   font-size: 2.8rem;
   font-weight: 400;
   letter-spacing: 0.25em;
@@ -426,7 +424,7 @@ button:focus {
 }
 
 .about-meta p {
-  font-family: var(--font-sans);
+  font-family: var(--font-main);
   font-size: 0.82rem;
   color: var(--color-text-light);
   margin: 0 0 6px 0;
@@ -455,7 +453,7 @@ button:focus {
 }
 
 .about-section-title {
-  font-family: var(--font-sans);
+  font-family: var(--font-main);
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -482,7 +480,7 @@ button:focus {
 }
 
 .about-year {
-  font-family: var(--font-sans);
+  font-family: var(--font-main);
   font-size: 0.72rem;
   font-weight: 500;
   color: var(--color-text-light);
@@ -492,7 +490,7 @@ button:focus {
 }
 
 .about-desc {
-  font-family: var(--font-sans);
+  font-family: var(--font-main);
   font-size: 0.82rem;
   color: var(--color-text);
   line-height: 1.75;

@@ -1,10 +1,26 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap");
+
+/* Single site-wide font. `html:root` outranks Bootstrap's `:root` so its
+   system-font defaults (loaded later) can't override it. */
+html:root {
+  --font-main: "Montserrat", sans-serif;
+  --bs-font-sans-serif: var(--font-main);
+  --bs-body-font-family: var(--font-main);
+}
 
 body {
   margin: 0;
-  font-family: "Montserrat", sans-serif;
+  font-family: var(--font-main);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: #fafaf8;
   color: #1a1a1a;
+}
+
+/* Form controls don't inherit font by default in all browsers */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
 }

@@ -11,7 +11,7 @@
 }
 
 .oversized-installations-page-header h1 {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--font-main);
   font-size: 2.2rem;
   font-weight: 400;
   letter-spacing: 0.2em;
@@ -21,7 +21,7 @@
 }
 
 .oversized-installations-page-header p {
-  font-family: "Montserrat", sans-serif;
+  font-family: var(--font-main);
   font-size: 0.7rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -64,7 +64,7 @@
 }
 
 .oversized-installations-gallery-container button {
-  font-family: "Montserrat", sans-serif;
+  font-family: var(--font-main);
   font-size: 0.68rem;
   font-weight: 500;
   letter-spacing: 0.18em;
@@ -139,7 +139,7 @@
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.4);
   color: rgba(255, 255, 255, 0.8);
-  font-family: "Montserrat", sans-serif;
+  font-family: var(--font-main);
   font-size: 0.65rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -163,7 +163,7 @@
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.3);
   color: rgba(255, 255, 255, 0.7);
-  font-family: "Montserrat", sans-serif;
+  font-family: var(--font-main);
   font-size: 0.65rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
